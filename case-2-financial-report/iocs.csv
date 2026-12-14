@@ -1,0 +1,7 @@
+type,value,context,confidence
+email,pavlodar.news@bk[.]ru,Phishing sender (possibly spoofed),Medium
+ip,91.195.240[.]94,Sender IP (SEDO GmbH AS47846; 2/92 on VirusTotal; community score -152),Medium
+filename,2024-financial-report.zip,Suspicious ZIP attachment (hash not obtained; not analyzed),Medium
+email_subject,2024 Financial Report,Phishing subject line,Medium
+internal_host,172.16.17.132 (Montague),Recipient host (no execution evidence found),Affected asset
+internal_user,montague@letsdefend[.]io,Email recipient,Affected asset

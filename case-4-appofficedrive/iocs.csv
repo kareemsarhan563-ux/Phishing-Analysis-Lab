@@ -1,0 +1,13 @@
+type,value,context,confidence
+email,support@appofficedrive[.]com,Phishing sender,High
+domain,appofficedrive[.]com,Sender domain (reputation not reviewed),Medium
+ip,194.14.208[.]16,Sender IP (Unrated on VirusTotal),Low
+filename,setup.zip,Email attachment,High
+filename,setup.v1.0.0.3.ps1,Script the email instructs the user to run,High
+filename,denis.zip,Password-protected archive extracted on host Brendan (relation to email likely but unconfirmed),Medium
+filename,denis.exe,Executable run from Downloads on host Brendan (not analyzed),Medium
+command,"""C:\Program Files\7-Zip\7z.exe"" x ""C:\Users\LetsDefend\Downloads\denis.zip"" -pinfected -o""C:\Users\LetsDefend\Downloads\denis"" -y",Archive extraction via PowerShell/7-Zip,High
+path,C:\Users\LetsDefend\Downloads\denis\denis.exe,Executed file path,Medium
+email_subject,The Latest Update,Phishing subject line,Medium
+internal_host,172.16.17.135 (Brendan),Host where extraction and execution were observed,Affected asset
+internal_user,brendan@letsdefend[.]io,Email recipient,Affected asset

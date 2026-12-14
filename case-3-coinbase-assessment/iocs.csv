@@ -1,0 +1,8 @@
+type,value,context,confidence
+email,trevorgreer9312@gmail[.]com,Phishing sender (free mail account using Coinbase name),High
+domain,blockchainjobhub[.]com,Phishing link domain (16/93 on VirusTotal),High
+url,hxxps://blockchainjobhub[.]com/invite/E3fM8yF7,"Link behind the ""Continue"" button; visited from host Ellen at 2025-03-07 00:21:35",High
+ip,91.231.86[.]6,Resolved IP of blockchainjobhub[.]com per VirusTotal,Medium
+email_subject,Invitation: Coinbase Crypto Trader Hiring Assessment,Phishing subject line,High
+internal_host,172.16.17.214 (Ellen),Host whose browser visited the phishing URL,Affected asset
+internal_user,ellen@letsdefend[.]io,Email recipient,Affected asset

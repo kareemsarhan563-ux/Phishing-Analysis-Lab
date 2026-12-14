@@ -1,0 +1,10 @@
+type,value,context,confidence
+domain,windows-update[.]site,Sender domain and malicious link destination (14/92 on VirusTotal),High
+url,hxxps://www[.]windows-update[.]site/,Link in email body (9/93 on VirusTotal),High
+url,hxxps://windows-update[.]site/,URL requested from internal host in proxy log,High
+email,update@windows-update[.]site,Phishing sender,High
+ip,132.232.40[.]201,Sender IP and proxy destination (Tencent Cloud AS45090; 2/92 on VirusTotal),Medium
+domain,microsoft-update[.]online,Related Microsoft-themed domain seen on same IP in passive DNS (0/92; related infrastructure only),Low
+email_subject,Upgrade your system to Windows 11 Pro for FREE,Phishing subject line,High
+internal_host,172.16.17.216 (Dylan),Host that connected to malicious IP at 2025-03-13 22:26:08,Affected asset
+internal_user,dylan@letsdefend[.]io,Email recipient,Affected asset
